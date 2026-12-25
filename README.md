@@ -3,6 +3,8 @@
 **An implementation of the Recursive Quantum Approximate Optimization Algorithm (RQAOA) for Combinatorial Optimization.**
 *Developed in collaboration with Orange Innovation.*
 
+**Team:** Nicolas Fagot, Georgia Abou Chebel, Saadeddine Dakdouki
+
 ---
 
 ## 📖 Overview
